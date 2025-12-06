@@ -6,10 +6,15 @@ import { GallerySection } from "@/components/gallery-section"
 import { GiftSection } from "@/components/gift-section"
 import { Footer } from "@/components/footer"
 import { Navigation } from "@/components/navigation"
+import { MusicPlayer } from "@/components/music-player"
+import { ScrollProgress } from "@/components/scroll-progress"
+import { FloatingHearts } from "@/components/floating-hearts"
 
 export default function WeddingPage() {
   return (
-    <main className="min-h-screen">
+    <main className="min-h-screen relative">
+      <ScrollProgress />
+      <FloatingHearts />
       <Navigation />
       <HeroSection />
       <CoupleSection />
@@ -18,6 +23,7 @@ export default function WeddingPage() {
       <GallerySection />
       <GiftSection />
       <Footer />
+      <MusicPlayer />
     </main>
   )
 }
